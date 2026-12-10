@@ -1,19 +1,19 @@
 {
-  "version": "0.1.6",
-  "notes": "Preparar tarjeta es más rápido: prueba de un minuto, recuerda las tarjetas ya probadas y baja el pack mientras tanto.",
-  "pub_date": "2026-11-10T17:54:55Z",
+  "version": "0.1.7",
+  "notes": "",
+  "pub_date": "2026-12-10T23:00:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOEV2RnJBOEJQdTVkMjFnaXh1a3NwaWlFZlpST2VKUURSRFZJVkRsQ1k3MFNuOE5NN09MUXQ3NHRhcHd6UytxbCs2TVNtNjJlc21RK2h6OGZsejNlNXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzMzMjk0CWZpbGU6T1FCLVVwZGF0ZXItTWFjLmFwcC50YXIuZ3oKbktFNGxCRjBQdURKOWp4ditwc2RORjhDZm8wKzNmd3BZQzUwcmNUbExRTjNhaHo2eWVNQWlBNHhERG5KcXcvdE0reFNWSWNERjZDQy92eFhlWEpZQWc9PQo=",
-      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.6/OQB-Updater-Mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOENpT3pGQTN6c3BkSGpDTTJCekZpOFdlTFdnNWo1ZUkxNGVvMTBkUXp2RmVSUjFlTGdxUGZUdGh0L1ZibndjOUhvZXJPcS9JaHVFRWFibmg1TnRHMXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzNjI5CWZpbGU6T1FCLVVwZGF0ZXItTWFjLmFwcC50YXIuZ3oKbkpDWmcreitoMjc5YU9zSWhXOVZQZjVpS2tadk80L2hnSFl4KzBTTUlMeExjU1dLSjhQeGorRVlNNUZ4UlhiK2JsVFZjM2RCaGdBNGlNYXlQbUFjQkE9PQo=",
+      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.7/OQB-Updater-Mac.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOEV2RnJBOEJQdTVkMjFnaXh1a3NwaWlFZlpST2VKUURSRFZJVkRsQ1k3MFNuOE5NN09MUXQ3NHRhcHd6UytxbCs2TVNtNjJlc21RK2h6OGZsejNlNXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzMzMjk0CWZpbGU6T1FCLVVwZGF0ZXItTWFjLmFwcC50YXIuZ3oKbktFNGxCRjBQdURKOWp4ditwc2RORjhDZm8wKzNmd3BZQzUwcmNUbExRTjNhaHo2eWVNQWlBNHhERG5KcXcvdE0reFNWSWNERjZDQy92eFhlWEpZQWc9PQo=",
-      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.6/OQB-Updater-Mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOENpT3pGQTN6c3BkSGpDTTJCekZpOFdlTFdnNWo1ZUkxNGVvMTBkUXp2RmVSUjFlTGdxUGZUdGh0L1ZibndjOUhvZXJPcS9JaHVFRWFibmg1TnRHMXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzNjI5CWZpbGU6T1FCLVVwZGF0ZXItTWFjLmFwcC50YXIuZ3oKbkpDWmcreitoMjc5YU9zSWhXOVZQZjVpS2tadk80L2hnSFl4KzBTTUlMeExjU1dLSjhQeGorRVlNNUZ4UlhiK2JsVFZjM2RCaGdBNGlNYXlQbUFjQkE9PQo=",
+      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.7/OQB-Updater-Mac.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOEYySVZkQzlyOVpUTXlhaHVFaVlwZzFyZ0xDMHdOdFp3dHRzZkFjWGhVVzlnU3RXY2hqZHpYTTF5L3dsTDFxT3gwL3FrUERCTlQxNVJQUzJ2cTc2d1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzMzMjk1CWZpbGU6T1FCLVVwZGF0ZXItUEMtc2V0dXAuZXhlCi9QbWJWdCtXYStJeFBEcUtWdS9oU1NqWmdQSFlheHRUVWFmWG9FU3VITFNwSDMveWZwMHEwSTg2eEhWY3haeVJJRldXNGZwOUZSdXRiQktxbTlmT0J3PT0K",
-      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.6/OQB-Updater-PC-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNCt4SkV1ZURDOEE5RzBBSmJyU1haS1pDQlpVSFVJSGdoU0p5bUJ5M0FxVUhnNU10Z3EyU3RtRGVhMkJaZGxqTmFmdEp4TWlGS3l2by9JL1lJNFlEMGk1VVJhNVZVSkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQzNjI5CWZpbGU6T1FCLVVwZGF0ZXItUEMtc2V0dXAuZXhlCmNXRHM2cHN0ZHhqK20wT0pQSjNMdmoxWVNUek1pMjhUUlJjaGpqSmpRZDR6MGlVLzN3dEZzSGI0R05EQ2VRK3JOb3RLL2dFQVhIbk9yUGk5WW9GSkJnPT0K",
+      "url": "https://github.com/ohquebacan/OQB-Updater-PC/releases/download/app-v0.1.7/OQB-Updater-PC-setup.exe"
     }
   }
 }
